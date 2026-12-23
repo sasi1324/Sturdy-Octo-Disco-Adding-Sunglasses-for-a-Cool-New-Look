@@ -27,8 +27,9 @@ Welcome to Sturdy Octo Disco, a fun and creative project designed to overlay sun
 
 ## Program:
 ### Developed By 
-### Tamil Pavalan M
-### 212223110058
+### Name : Sasinthara S
+
+### Register Number : 212223110045
 
 ```
 # Import libraries
@@ -36,7 +37,7 @@ import cv2
 import numpy as np
 import matplotlib.pyplot as plt
 # Load the Face Image
-faceImage = cv2.imread('myphoto.png')
+faceImage = cv2.imread('sasi.jpeg')
 plt.imshow(faceImage[:,:,::-1]);plt.title("Face")
 Text(0.5, 1.0, 'Face')
 
@@ -192,17 +193,17 @@ plt.show()
 ```
 ## Output:
 
-<img width="333" height="434" alt="download" src="https://github.com/user-attachments/assets/d6969167-7a09-4d7b-b3dc-1bcab7f9aa4b" />
+<img width="354" height="434" alt="download" src="https://github.com/user-attachments/assets/9cf9aaa6-1c29-4758-bc55-a4e1537a0c30" />
 
-<img width="795" height="383" alt="download" src="https://github.com/user-attachments/assets/b63fb3b3-cfe7-49d2-abe9-780cbf0845f6" />
+<img width="795" height="383" alt="download" src="https://github.com/user-attachments/assets/b33c0819-b130-4907-9702-c69332ec1a1a" />
 
-<img width="1219" height="309" alt="download" src="https://github.com/user-attachments/assets/8f14d126-698a-4429-be8f-f7dad381681c" />
+<img width="1219" height="309" alt="download" src="https://github.com/user-attachments/assets/2e67f60e-2c35-46e0-b7d9-068764c2d81a" />
 
-<img width="482" height="657" alt="download" src="https://github.com/user-attachments/assets/d5774d0b-9493-46d4-9bce-032efdfda295" />
+<img width="500" height="657" alt="download" src="https://github.com/user-attachments/assets/075696ae-5775-4cb2-b160-f1798a169a38" />
 
-<img width="1415" height="178" alt="download" src="https://github.com/user-attachments/assets/d913becd-9c9e-4f75-b94a-25616081361f" />
+<img width="1415" height="162" alt="download" src="https://github.com/user-attachments/assets/98524619-48aa-442b-bb59-399f6d96a0b7" />
 
-<img width="931" height="580" alt="download" src="https://github.com/user-attachments/assets/bc5f3d7e-761c-4bdb-a073-49dbc20551da" />
+<img width="948" height="580" alt="download" src="https://github.com/user-attachments/assets/57705a07-791c-43ad-8eda-6de88ab5e823" />
 
 ## Result:
 
